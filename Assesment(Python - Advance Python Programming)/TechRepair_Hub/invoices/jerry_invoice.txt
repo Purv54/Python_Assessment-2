@@ -1,0 +1,6 @@
+
+Customer: jerry
+Service Cost: 500.0
+Parts Cost: 678.0
+Tax: 212.04
+Total Amount: 1390.04
