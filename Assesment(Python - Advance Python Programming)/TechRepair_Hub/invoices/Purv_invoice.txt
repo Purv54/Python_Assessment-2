@@ -1,6 +1,0 @@
-
-Customer: Purv
-Service Cost: 500.0
-Parts Cost: 300.0
-Tax: 144.0
-Total Amount: 944.0

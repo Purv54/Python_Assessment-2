@@ -1,6 +1,0 @@
-
-Customer: om
-Service Cost: 400.0
-Parts Cost: 150.0
-Tax: 99.0
-Total Amount: 649.0
