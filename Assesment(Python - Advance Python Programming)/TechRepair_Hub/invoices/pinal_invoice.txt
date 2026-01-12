@@ -1,0 +1,6 @@
+
+Customer: pinal
+Service Cost: 577.0
+Parts Cost: 788.0
+Tax: 245.7
+Total Amount: 1610.7
